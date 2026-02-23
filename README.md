@@ -15,12 +15,11 @@ It is designed to support business decision-making by analyzing:
 
 ---
 ## 📷 Dashboard Preview
-['Executive Sales Overview'
-](/images/Screenshot%202026-02-23%20182320.png)
+### Executive Overview
+![Executive Overview](./Dashboard_Screenshots/Screenshot%202026-02-23%20182320.png)
 
-['Customer Insights
-'](/images/Screenshot%202026-02-23%20182112.png)
-
+### Customer Insights
+![Customer Insights](./Dashboard_Screenshots/Screenshot%202026-02-23%20182112.png)
 ---
 
 ## 🎯 Business Objectives
